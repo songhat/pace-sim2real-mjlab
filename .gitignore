@@ -11,3 +11,5 @@ wandb/
 dist/
 build/
 site/
+
+MUJOCO_LOG.TXT
